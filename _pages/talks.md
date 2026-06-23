@@ -7,6 +7,16 @@ author_profile: true
 
 {% include base_path %}
 
+
+### 2026
+
+* January 14 - January 16, **1st ASTIN Bulletin Conference**. ETH Zurich, Zurich (CH). Talk: *A Poisson Super Learner for the time to event analysis of survival and competing risks data*.
+
+### 2025
+
+* December 15 - December 18, **IMS International Conference on Statistics and Data Science**. Stockholm University, Sevilla (SPA). Talk: *A Poisson Super Learner for the time to event analysis of survival and competing risks data*.
+
+
 ### 2024
 
 * August 14 - August 16, **Scandinavian Actuarial Conference 2024**. University of Copenhagen, Copenhagen (DK). Talk: *A machine learning approach based on survival analysis for IBNR frequencies in non-life reserving*.

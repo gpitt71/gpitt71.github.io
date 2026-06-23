@@ -10,11 +10,11 @@ redirect_from:
 
 I am a postdoctoral researcher in the Section of Biostatistics at the Department of Public Health, University of Copenhagen.
 
-You can contact me at name(dot)surname(at)sund(dot)ku(dot)dk.
-
 My research focuses on developing statistical machine learning methods for time-to-event data to address real-world problems involving large and complex datasets, with applications in insurance claims reserving, human mortality modelling, and clinical risk prediction.
 
 Alongside my research, I enjoy programming and developing open-source tools for practitioners and academics.
+
+You can contact me at name(dot)surname(at)sund(dot)ku(dot)dk.
 
 Education
 ========================
