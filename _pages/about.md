@@ -12,9 +12,9 @@ I am a postdoctoral researcher in the Section of Biostatistics at the Department
 
 You can contact me at name(dot)surname(at)sund(dot)ku(dot)dk.
 
-My research interests include machine learning methods for time-to-event analysis of insurance and medical data, including settings with censoring and truncation, as well as statistical models for age-period-cohort data and claims development triangles.
+My research focuses on developing statistical machine learning methods for time-to-event data to address real-world problems involving large and complex datasets, with applications in insurance claims reserving, human mortality modelling, and clinical risk prediction.
 
-I enjoy programming and developing open-source tools for practitioners and academics alongside my research.
+Alongside my research, I enjoy programming and developing open-source tools for practitioners and academics.
 
 Education
 ========================
