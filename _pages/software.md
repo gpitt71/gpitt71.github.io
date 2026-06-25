@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: " "
-permalink: /publications/
+permalink: /software/
 author_profile: true
 ---
 
