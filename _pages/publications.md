@@ -43,25 +43,3 @@ Ph.D. thesis
 
 * Pittarello, G. (2024). *Advances in Claims Reserve Modelling*. [Catalogo IRIS](https://iris.uniroma1.it/handle/11573/1710697).
 
-Software
-============
-
-* Pittarello, G., Gerds, T., & Rytgaard, H. C. (2026). [poissonsuperlearner (R package)](https://github.com/gpitt71/poissonsuperlearner).
-
-* Pittarello, G., Hiabu, M., & Hofman, E. (2023). [ReSurv (R package)](https://github.com/edhofman/ReSurv).
-
-* Pittarello, G., Hiabu, M., & Villegas, A. (2022). [clmplus (R package)](https://github.com/gpitt71/clmplus).
-
-* Pittarello, G., Luini, E., & Marchione, M. M. (2022). [GEMAct (Python package)](https://github.com/gpitt71/gemact-code).
-
-Peer reviewer
-====================
-
-* Annals of Operations Research
-* ASTIN Bulletin: The Journal of the IAA
-* Scandinavian Actuarial Journal
-* Annals of Actuarial Science
-* Frontiers in Public Health
-* Insurance: Mathematics and Economics
-
-
