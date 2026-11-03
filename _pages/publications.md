@@ -27,6 +27,8 @@ Conference papers
 Submitted manuscripts
 ========================
 
+* Pittarello, G., Gerds, T., Rønn P.F., & Rytgaard H.C. (2026). Poisson Super Learning for survival and competing risks on a discretized time scale. [arXiv:2611.03256](https://arxiv.org/pdf/2611.03256).
+
 * Lindholm, M., & Pittarello, G. (2025). Forecasting sub-population mortality using credibility theory. [arXiv:2507.12330](https://arxiv.org/abs/2507.12330).
 
 * Hiabu, M., Hofman, E. D., & Pittarello, G. (2023). A machine learning approach based on survival analysis for IBNR frequencies in non-life reserving. [arXiv:2312.14549](https://arxiv.org/abs/2312.14549).
