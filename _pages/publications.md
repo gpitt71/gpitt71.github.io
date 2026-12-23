@@ -11,7 +11,7 @@ author_profile: true
 Peer-reviewed articles
 ========================
 
-* Lindholm, M., & Pittarello, G. (2026+). Forecasting sub-population mortality using credibility theory. *The Biometrical Journal (to appear)* [arXiv:2507.12330](https://arxiv.org/abs/2507.12330).
+* Lindholm, M., and Pittarello, G. (2026). “ Forecasting Subpopulation Mortality Using Credibility Theory.” *Biometrical Journal* 68, no. 6: [e70211](https://doi.org/10.1002/bimj.70211) [arXiv:2507.12330](https://arxiv.org/abs/2507.12330).
 
 * Pittarello, G., Hiabu, M., & Villegas, A. M. (2025). Replicating and Extending Chain-Ladder via an Age–Period–Cohort Structure on the Claim Development in a Run-Off Triangle. *North American Actuarial Journal* [arXiv:2301.03858](https://arxiv.org/abs/2301.03858).
 
